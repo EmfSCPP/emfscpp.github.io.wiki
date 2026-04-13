@@ -9,3 +9,5 @@
 ### Issues
 > If you are able to find an issue with the text provided in the wiki, or perhaps the imagery(any inaccurate or misleading information qualifies), you can create an issue in the **emfscpp.github.io** repository, with the "Wiki" label, and I will attend to it.
 
+[Create an Issue?](https://github.com/EmfSCPP/emfscpp.github.io/issues/new)
+
